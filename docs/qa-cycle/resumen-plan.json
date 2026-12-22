@@ -1,0 +1,50 @@
+{
+  "proyecto": "Gestor de Tareas API (Prueba)",
+  "modulo": "Tareas (/tasks)",
+  "fecha": "2026-12-22",
+  "documento_fuente": {
+    "nombre": "docs/documento-funcional.md",
+    "version": "No declarado"
+  },
+  "calendario_declarado": false,
+  "recursos_declarados": false,
+  "alcance": {
+    "in_scope": [
+      { "id": "SCP-01", "modulo": "Crear tarea", "descripcion": "POST /tasks: respuestas y cuerpo contra el contrato.", "fuente_cita": "RN-01; docs/openapi.yaml, POST /tasks" },
+      { "id": "SCP-02", "modulo": "Consultar tarea", "descripcion": "GET /tasks/{id}: respuestas y cuerpo contra el contrato.", "fuente_cita": "RN-02; docs/openapi.yaml, GET /tasks/{id}" },
+      { "id": "SCP-03", "modulo": "Eliminar tarea", "descripcion": "DELETE /tasks/{id}: respuestas contra el contrato.", "fuente_cita": "RN-03; docs/openapi.yaml, DELETE /tasks/{id}" },
+      { "id": "SCP-04", "modulo": "Autenticación", "descripcion": "Acceso sin token y con token inválido o vencido.", "fuente_cita": "RS-01; respuestas 401 del contrato" },
+      { "id": "SCP-05", "modulo": "Autorización", "descripcion": "Acceso a tareas de otro usuario.", "fuente_cita": "RS-02; respuestas 403 de GET /tasks/{id} y DELETE /tasks/{id}" },
+      { "id": "SCP-06", "modulo": "Exposición de datos", "descripcion": "Respuestas de error sin trazas internas ni datos de otros usuarios.", "fuente_cita": "RS-03" },
+      { "id": "SCP-07", "modulo": "Entrada malformada", "descripcion": "Datos inválidos en POST /tasks y formato de id inválido en GET /tasks/{id} y DELETE /tasks/{id}.", "fuente_cita": "docs/openapi.yaml, respuestas 400 de las tres operaciones" },
+      { "id": "SCP-08", "modulo": "Secretos en el código", "descripcion": "Revisión del código de pruebas que se genere.", "fuente_cita": "security.validation_required: true; rules/AGENTS.md §6" }
+    ],
+    "out_of_scope": [
+      { "id": "OOS-01", "elemento": "Pentesting", "justificacion": "Excluido por rules/AGENTS.md §6." },
+      { "id": "OOS-02", "elemento": "Fuerza bruta", "justificacion": "Excluido por rules/AGENTS.md §6." },
+      { "id": "OOS-03", "elemento": "Denegación de servicio", "justificacion": "Excluido por rules/AGENTS.md §6." },
+      { "id": "OOS-04", "elemento": "Rendimiento y carga", "justificacion": "Ningún requisito lo pide." },
+      { "id": "OOS-05", "elemento": "Interfaz de usuario", "justificacion": "El stack es api-rest y ninguna fuente describe pantallas." },
+      { "id": "OOS-06", "elemento": "Edición de tareas", "justificacion": "RS-02 menciona «modificar», y ninguna fuente declara una operación de edición." }
+    ]
+  },
+  "riesgos": [
+    { "id": "RSK-01", "descripcion": "Resultado esperado contradictorio en GET /tasks/{id} (AMB-01).", "categoria": "Técnico", "probabilidad": "Baja", "impacto": "Medio", "nivel": "Bajo", "mitigacion": "Aplicada: DEC-01 fija 404 y el contrato está corregido." },
+    { "id": "RSK-02", "descripcion": "Eliminación sin contrato (GAP-01).", "categoria": "Alcance", "probabilidad": "Baja", "impacto": "Medio", "nivel": "Bajo", "mitigacion": "Aplicada: la operación está en el contrato (DEC-12)." },
+    { "id": "RSK-03", "descripcion": "Eliminación de una tarea ajena sin respuesta inequívoca (AMB-02).", "categoria": "Negocio", "probabilidad": "Baja", "impacto": "Alto", "nivel": "Medio", "mitigacion": "Aplicada: DEC-07 fija 403 y el contrato lo declara." },
+    { "id": "RSK-04", "descripcion": "Usuarios y tokens de prueba sin cargar en el entorno (RIE-04).", "categoria": "Operativo", "probabilidad": "Media", "impacto": "Alto", "nivel": "Alto", "mitigacion": "Cargar credenciales sintéticas por variables de entorno (DEC-09)." },
+    { "id": "RSK-05", "descripcion": "Disponibilidad del entorno local o simulado sin declarar.", "categoria": "Operativo", "probabilidad": "Media", "impacto": "Alto", "nivel": "Alto", "mitigacion": "Mantener la ejecución No declarado y sin envío real (DEC-15)." }
+  ],
+  "criterios_salida": {
+    "porcentaje_ejecucion_alta": 100,
+    "porcentaje_aprobacion_total": 95,
+    "defectos_criticos_permitidos": 0,
+    "flakiness_max": 2
+  },
+  "metricas": {
+    "total_in_scope": 8,
+    "total_out_of_scope": 6,
+    "total_riesgos": 5,
+    "riesgos_criticos": 0
+  }
+}

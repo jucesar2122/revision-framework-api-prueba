@@ -1,0 +1,26 @@
+--- simulador/servidor.mjs
++++ mutantes/M4-sql-en-minusculas.mjs
+@@ -1,4 +1,6 @@
+ /**
++ * COPIA M4 CON DEFECTO INTENCIONAL (sql-en-minusculas). Solo sirve para medir detección.
++ *
+  * Simulador local del Gestor de Tareas. No es la API real.
+  *
+  * Del contrato (docs/openapi.yaml) salen las rutas, la validación de datos, el valor por defecto
+@@ -50,7 +52,8 @@
+ function tareaPropia(usuario, id) {
+   const tarea = tareas.get(id);
+   if (!tarea) {
+-    throw new ErrorApi(404, 'Tarea no encontrada');
++    // DEFECTO M4: el error 404 expone SQL en minúsculas, sin traza.
++    throw new ErrorApi(404, 'select id, title, status from tareas where id = 1');
+   }
+   if (tarea.dueno !== usuario) {
+     throw new ErrorApi(403, 'Sin permisos sobre la tarea');
+@@ -167,5 +170,5 @@
+ });
+ 
+ servidor.listen(Number(base.port || 80), 'localhost', () => {
+-  console.log(`SIMULADOR LOCAL en ${base.origin}, contrato ${contrato.info.version}`);
++  console.log(`COPIA M4 CON DEFECTO INTENCIONAL en ${base.origin}, contrato ${contrato.info.version}`);
+ });

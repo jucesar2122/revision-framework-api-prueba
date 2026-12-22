@@ -1,0 +1,102 @@
+openapi: 3.0.3
+info:
+  title: Gestor de Tareas API (Prueba)
+  version: 1.0.0
+paths:
+  /tasks:
+    post:
+      summary: Crear una tarea
+      security:
+        - bearerAuth: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required:
+                - title
+              properties:
+                title:
+                  type: string
+                  minLength: 3
+                  maxLength: 80
+                status:
+                  type: string
+                  enum: [pending, done]
+                  default: pending
+      responses:
+        '201':
+          description: Tarea creada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Task'
+        '400':
+          description: Datos inválidos
+        '401':
+          description: No autenticado
+  /tasks/{id}:
+    get:
+      summary: Consultar una tarea por ID
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Tarea encontrada
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Task'
+        '400':
+          description: Formato de id inválido
+        '401':
+          description: No autenticado
+        '403':
+          description: Sin permisos sobre la tarea
+        '404':
+          description: Tarea no encontrada
+    delete:
+      summary: Eliminar una tarea propia
+      security:
+        - bearerAuth: []
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '204':
+          description: Tarea eliminada
+        '400':
+          description: Formato de id inválido
+        '401':
+          description: No autenticado
+        '403':
+          description: Sin permisos sobre la tarea
+        '404':
+          description: Tarea no encontrada
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    Task:
+      type: object
+      required: [id, title, status]
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+        status:
+          type: string
+          enum: [pending, done]

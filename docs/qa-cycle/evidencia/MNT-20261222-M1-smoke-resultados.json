@@ -1,0 +1,382 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\PC 2026\\projects\\Revision Framework API\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--reporter=list,json",
+      "--grep",
+      "@smoke"
+    ],
+    "configFile": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\playwright.config.ts",
+    "rootDir": "C:/Users/PC 2026/projects/Revision Framework API/tests/api",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/PC 2026/projects/Revision Framework API/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/PC 2026/projects/Revision Framework API/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api",
+        "snapshotDir": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {},
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "consultar-tarea.spec.ts",
+      "file": "consultar-tarea.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "US-02 Consultar una tarea por ID",
+          "file": "consultar-tarea.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-009 - Consultar una tarea propia",
+              "ok": true,
+              "tags": [
+                "TC-009",
+                "api",
+                "smoke",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 108,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:50:40.609Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-1e2083cf24fd28ec5782",
+              "file": "consultar-tarea.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-011 - Impedir la consulta de una tarea ajena",
+              "ok": false,
+              "tags": [
+                "TC-011",
+                "api",
+                "smoke",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 150,
+                      "error": {
+                        "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                        "stack": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\consultar-tarea.spec.ts:29:5",
+                        "location": {
+                          "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                          "column": 48,
+                          "line": 12
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\src\\fixtures\\verificaciones.ts:12\n\n \u001b[90m 10 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(hallazgosDelError(respuesta\u001b[33m.\u001b[39mtexto\u001b[33m,\u001b[39m titulosAjenos)\u001b[33m,\u001b[39m \u001b[32m`Contenido de la respuesta ${respuesta.estado}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   expect(respuesta\u001b[33m.\u001b[39mestado\u001b[33m,\u001b[39m \u001b[32m'Código de estado'\u001b[39m)\u001b[33m.\u001b[39mtoBe(esperado)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m }\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m/** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                            "column": 48,
+                            "line": 12
+                          },
+                          "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n   at ..\\..\\src\\fixtures\\verificaciones.ts:12\n\n  10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);\n  11 |   }\n> 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);\n     |                                                ^\n  13 | }\n  14 |\n  15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\consultar-tarea.spec.ts:29:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:50:40.644Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results\\consultar-tarea-US-02-Cons-9d47c-consulta-de-una-tarea-ajena\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                        "column": 48,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-afa932bf26df6f666357",
+              "file": "consultar-tarea.spec.ts",
+              "line": 24,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "crear-tarea.spec.ts",
+      "file": "crear-tarea.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "US-01 Crear una tarea",
+          "file": "crear-tarea.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-001 - Crear una tarea con title y status válidos [pending]",
+              "ok": true,
+              "tags": [
+                "TC-001",
+                "api",
+                "smoke",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 20,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:50:40.787Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-0eeabc91add9b0c2b79a",
+              "file": "crear-tarea.spec.ts",
+              "line": 7,
+              "column": 5
+            },
+            {
+              "title": "TC-001 - Crear una tarea con title y status válidos [done]",
+              "ok": true,
+              "tags": [
+                "TC-001",
+                "api",
+                "smoke",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 24,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:50:40.814Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-1f668849a86d90dc4047",
+              "file": "crear-tarea.spec.ts",
+              "line": 7,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "eliminar-tarea.spec.ts",
+      "file": "eliminar-tarea.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "US-03 Eliminar una tarea propia",
+          "file": "eliminar-tarea.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-014 - Eliminar una tarea propia",
+              "ok": true,
+              "tags": [
+                "TC-014",
+                "api",
+                "smoke",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:50:40.854Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-aa330cd2b134a6b5cc75",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 5,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-22T21:50:38.070Z",
+    "duration": 2955.5419999999995,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

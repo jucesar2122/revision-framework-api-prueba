@@ -1,0 +1,44 @@
+{
+  "proyecto": "Gestor de Tareas API (Prueba)",
+  "fecha": "2026-12-22",
+  "tipo_mantenimiento": "Evolutivo",
+  "metricas_mantenimiento": {
+    "total_selectores_actualizados": 0,
+    "total_casos_flaky_mitigados": 0,
+    "total_casos_podados": 0,
+    "porcentaje_ahorro_tiempo": "No declarado"
+  },
+  "selectores_refactorizados": [],
+  "casos_podados": [],
+  "tests_silenciados": [],
+  "aprobaciones_poda": [],
+  "acciones_abiertas": [
+    {
+      "descripcion": "ACT-01: @must detecta la fuga de datos en el error 404",
+      "responsable": "QA",
+      "estado": "Cerrada"
+    },
+    {
+      "descripcion": "ACT-03: @smoke incluye el acceso cruzado de TC-011",
+      "responsable": "QA",
+      "estado": "Cerrada"
+    },
+    {
+      "descripcion": "ACT-04: detectar SQL en minúsculas, comprobado con la copia M4",
+      "responsable": "QA",
+      "estado": "Cerrada"
+    },
+    {
+      "descripcion": "ACT-02: medir la flakiness con 10 corridas completas seguidas; resultado 0%",
+      "responsable": "QA",
+      "estado": "Cerrada"
+    },
+    {
+      "descripcion": "ACT-05: definir un entorno de la API real y autorizar una corrida contra él. Pendiente externo: no hay entorno",
+      "responsable": "Product Owner y QA",
+      "estado": "Abierta"
+    }
+  ],
+  "cobertura_rtm_preservada": true,
+  "ciclo_completado": true
+}

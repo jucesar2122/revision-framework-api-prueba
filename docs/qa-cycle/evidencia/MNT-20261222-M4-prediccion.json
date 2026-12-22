@@ -1,0 +1,9 @@
+{
+  "registrada": "2026-12-22T18:56:07-03:00",
+  "variantes_que_deben_fallar": {
+    "TC-010": 1,
+    "TC-015": 1,
+    "TC-022": 2
+  },
+  "hallazgo_unico": "contiene SQL"
+}

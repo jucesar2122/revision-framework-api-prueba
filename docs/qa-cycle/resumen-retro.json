@@ -1,0 +1,68 @@
+{
+  "proyecto": "Gestor de Tareas API (Prueba)",
+  "ciclo": "Tareas (/tasks), contrato 1.0.0",
+  "fecha": "2026-12-22",
+  "metricas_ciclo": {
+    "flakiness_rate": 0.0,
+    "defectos_shift_left": 0,
+    "defectos_ejecucion": 0,
+    "lead_time_dias": 0,
+    "cumplimiento_criterios_salida": 100.0
+  },
+  "causas_raiz": [
+    {
+      "incidencia": "Una corrida filtrada por @must no detecta la fuga de SQL y traza en el error 404 (incidencia de proceso, no defecto del producto)",
+      "causa_raiz_final": "El proceso asignó etiquetas de ejecución a partir de la prioridad del backlog, sin un paso que las contraste con la severidad del riesgo que cubre cada caso"
+    }
+  ],
+  "plan_accion_smart": [
+    {
+      "id": "ACT-01",
+      "accion": "Lograr que una corrida `@must` detecte la fuga de datos en errores. Dos caminos: sumar la revisión de contenido a `TC-010` y `TC-015`, o pasar US-04 a `Must`",
+      "kpi_exito": "La corrida `@must` contra la copia M2 falla en al menos 1 caso, y contra el simulador sin defectos pasa completa",
+      "responsable": "QA; Product Owner si cambia la prioridad",
+      "plazo": "Etapa 8 de este ciclo",
+      "estado": "Cerrada"
+    },
+    {
+      "id": "ACT-02",
+      "accion": "Medir la flakiness con 10 corridas completas seguidas contra el simulador local, sin cambios entre ellas",
+      "kpi_exito": "10 corridas registradas, porcentaje de casos con resultados distintos calculado, y el 2 % confirmado o ajustado con una decisión",
+      "responsable": "QA",
+      "plazo": "Antes del próximo reporte de calidad",
+      "estado": "Cerrada"
+    },
+    {
+      "id": "ACT-03",
+      "accion": "Incluir un caso de acceso cruzado, `TC-011` o `TC-016`, en `@smoke`",
+      "kpi_exito": "La corrida `@smoke` contra la copia M1 falla en al menos 1 caso",
+      "responsable": "QA",
+      "plazo": "Etapa 8 de este ciclo",
+      "estado": "Cerrada"
+    },
+    {
+      "id": "ACT-04",
+      "accion": "Ampliar los patrones de `DEC-19` para reconocer SQL en minúsculas",
+      "kpi_exito": "Una copia que expone SQL en minúsculas es detectada, y los 22 casos siguen `PASSED` contra el simulador",
+      "responsable": "QA, con confirmación de quien decidió `DEC-19`",
+      "plazo": "Etapa 8 de este ciclo",
+      "estado": "Cerrada"
+    },
+    {
+      "id": "ACT-05",
+      "accion": "Definir un entorno de la API real y autorizar una corrida completa contra él",
+      "kpi_exito": "22 casos con resultado y evidencia, en un informe que nombre ese entorno",
+      "responsable": "Product Owner y QA",
+      "plazo": "Antes de decidir la publicación de una API real",
+      "estado": "Pendiente externo: falta un entorno de la API real"
+    }
+  ],
+  "deuda_tecnica_mantenimiento": [
+    "TC-022 es el único caso que revisa el contenido del 404 y queda fuera de @must (ACT-01).",
+    "@smoke no incluye ningún caso de acceso cruzado (ACT-03).",
+    "Los patrones de SQL solo reconocen mayúsculas (ACT-04).",
+    "El simulador y sus copias se mantienen a mano: un cambio en las reglas del contrato exige revisarlos.",
+    "Las respuestas 5xx no tienen un caso propio, porque el contrato no las declara."
+  ],
+  "listo_para_mantenimiento": true
+}

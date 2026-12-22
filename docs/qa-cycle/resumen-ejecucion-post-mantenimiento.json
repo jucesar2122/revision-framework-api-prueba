@@ -1,0 +1,172 @@
+{
+  "proyecto": "Gestor de Tareas API (Prueba)",
+  "perfil": "Regression (suite completa), posterior al mantenimiento",
+  "fecha_inicio": "2026-12-22 18:49:44",
+  "duracion_segundos": 3.7,
+  "entorno": "Simulador local en http://localhost:4010. No es una API productiva ni la API real",
+  "metricas": {
+    "total": 22,
+    "passed": 22,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "pass_rate": 100.0
+  },
+  "resultados_casos": [
+    {
+      "id_caso": "TC-001",
+      "estado": "PASSED",
+      "duracion_ms": 41,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-002",
+      "estado": "PASSED",
+      "duracion_ms": 26,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-003",
+      "estado": "PASSED",
+      "duracion_ms": 7,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-004",
+      "estado": "PASSED",
+      "duracion_ms": 12,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-005",
+      "estado": "PASSED",
+      "duracion_ms": 11,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-006",
+      "estado": "PASSED",
+      "duracion_ms": 5,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-007",
+      "estado": "PASSED",
+      "duracion_ms": 13,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-008",
+      "estado": "PASSED",
+      "duracion_ms": 14,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-009",
+      "estado": "PASSED",
+      "duracion_ms": 165,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-010",
+      "estado": "PASSED",
+      "duracion_ms": 218,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-011",
+      "estado": "PASSED",
+      "duracion_ms": 14,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-012",
+      "estado": "PASSED",
+      "duracion_ms": 40,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-013",
+      "estado": "PASSED",
+      "duracion_ms": 11,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-014",
+      "estado": "PASSED",
+      "duracion_ms": 12,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-015",
+      "estado": "PASSED",
+      "duracion_ms": 11,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-016",
+      "estado": "PASSED",
+      "duracion_ms": 12,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-017",
+      "estado": "PASSED",
+      "duracion_ms": 41,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-018",
+      "estado": "PASSED",
+      "duracion_ms": 10,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-019",
+      "estado": "PASSED",
+      "duracion_ms": 24,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-020",
+      "estado": "PASSED",
+      "duracion_ms": 179,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-021",
+      "estado": "PASSED",
+      "duracion_ms": 22,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    },
+    {
+      "id_caso": "TC-022",
+      "estado": "PASSED",
+      "duracion_ms": 31,
+      "intentos": 1,
+      "evidencia_path": "docs/qa-cycle/evidencia/MNT-20261222-SIM-resultados.json"
+    }
+  ],
+  "listo_para_reporte": true
+}

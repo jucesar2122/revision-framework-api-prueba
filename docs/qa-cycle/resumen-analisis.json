@@ -1,0 +1,152 @@
+{
+  "modulo": "Tareas (/tasks)",
+  "documento_analizado": "docs/documento-funcional.md",
+  "fecha": "2026-12-22",
+  "contexto_disponible": true,
+  "metricas": {
+    "total_gaps": 5,
+    "gaps_alta": 0,
+    "gaps_media": 5,
+    "gaps_baja": 0,
+    "total_ambiguedades": 2,
+    "total_riesgos": 4,
+    "riesgos_criticos": 0,
+    "riesgos_altos": 4,
+    "riesgos_medios": 0,
+    "riesgos_bajos": 0,
+    "total_preguntas": 7
+  },
+  "veredicto": {
+    "dictamen": "REQUIERE ACLARACIÓN DEL NEGOCIO",
+    "regla_precedencia": 2,
+    "justificacion": "No hay gaps de severidad Alta ni riesgos de nivel Crítico. Hay 5 gaps de severidad Media, 2 ambigüedades, 4 riesgos de nivel Alto y 7 preguntas abiertas."
+  },
+  "gaps": [
+    {
+      "id": "GAP-01",
+      "seccion": "RN-03; docs/openapi.yaml, paths",
+      "descripcion": "DELETE /tasks/{id} está en el documento funcional y falta en el contrato.",
+      "severidad": "Media",
+      "evidencia": "RN-03 declara DELETE /tasks/{id} con 204. En /tasks/{id} el contrato declara solo get. RN-03 conserva método, ruta y código de éxito."
+    },
+    {
+      "id": "GAP-02",
+      "seccion": "RN-03",
+      "descripcion": "Respuesta de DELETE /tasks/{id} cuando la tarea no existe: No declarado.",
+      "severidad": "Media",
+      "evidencia": "RN-02 fija el caso inexistente solo para GET. RN-03 declara solo el 204."
+    },
+    {
+      "id": "GAP-03",
+      "seccion": "RN-01",
+      "descripcion": "Valor de status cuando no se envía al crear: No declarado.",
+      "severidad": "Media",
+      "evidencia": "RN-01 declara status opcional. El contrato exige status en la respuesta Task y no declara un valor por defecto."
+    },
+    {
+      "id": "GAP-04",
+      "seccion": "RS-03; respuestas de error del contrato",
+      "descripcion": "Cuerpo de las respuestas de error y respuestas 5xx: No declarado.",
+      "severidad": "Media",
+      "evidencia": "Las respuestas 400, 401 y 403 del contrato no tienen content. El contrato no declara respuestas 5xx."
+    },
+    {
+      "id": "GAP-05",
+      "seccion": "RN-02; docs/openapi.yaml, parámetro id",
+      "descripcion": "Respuesta de GET /tasks/{id} cuando id no es un entero: No declarado.",
+      "severidad": "Media",
+      "evidencia": "El contrato declara id como integer y describe su 400 como «Tarea no encontrada». Ninguna fuente fija la respuesta ante un formato inválido."
+    }
+  ],
+  "ambiguedades": [
+    {
+      "id": "AMB-01",
+      "seccion": "RN-02; docs/openapi.yaml, GET /tasks/{id}",
+      "cita_textual": "Documento: \"Si la tarea **no existe**, el sistema debe responder `404`.\" Contrato: \"'400': description: Tarea no encontrada (CONTRADICCIÓN INTENCIONAL con RN-02)\"",
+      "conflicto": "Conflicto de oráculos: dos fuentes completas fijan códigos distintos para el mismo caso. Prevalencia: No declarado.",
+      "propuesta_redaccion": "Al consultar GET /tasks/{id} con un id inexistente, el sistema responde [código que confirme el PO], con el mismo código en RN-02 y en el contrato."
+    },
+    {
+      "id": "AMB-02",
+      "seccion": "RS-02; RN-03",
+      "cita_textual": "Un usuario no puede leer ni modificar tareas de otro usuario. En ese caso, responder `403`.",
+      "conflicto": "«Modificar» puede incluir eliminar o limitarse a editar. RN-03 no fija la respuesta para una tarea ajena.",
+      "propuesta_redaccion": "Un usuario no puede leer ni eliminar tareas de otro usuario; en ambos casos el sistema responde [código que confirme el PO]."
+    }
+  ],
+  "riesgos": [
+    {
+      "id": "RIE-01",
+      "categoria": "Técnico",
+      "descripcion": "Un cliente hecho según el contrato y una prueba hecha según RN-02 esperan códigos distintos ante una tarea inexistente (AMB-01).",
+      "probabilidad": "Alta",
+      "impacto": "Media",
+      "nivel": "Alto",
+      "mitigacion": "Registrar por escrito qué fuente prevalece y corregir la otra antes de diseñar."
+    },
+    {
+      "id": "RIE-02",
+      "categoria": "Técnico",
+      "descripcion": "La eliminación queda sin validación de contrato (GAP-01).",
+      "probabilidad": "Alta",
+      "impacto": "Media",
+      "nivel": "Alto",
+      "mitigacion": "Agregar la operación al contrato o retirar RN-03."
+    },
+    {
+      "id": "RIE-03",
+      "categoria": "Negocio",
+      "descripcion": "La eliminación de una tarea ajena queda sin una respuesta inequívoca (AMB-02).",
+      "probabilidad": "Media",
+      "impacto": "Alta",
+      "nivel": "Alto",
+      "mitigacion": "Definir en RS-02 si incluye la eliminación y su respuesta."
+    },
+    {
+      "id": "RIE-04",
+      "categoria": "Automatización",
+      "descripcion": "RS-01 exige token en todas las operaciones y RS-02 necesita al menos dos usuarios. La provisión de usuarios y tokens es No declarado.",
+      "probabilidad": "Media",
+      "impacto": "Alta",
+      "nivel": "Alto",
+      "mitigacion": "Declarar cómo se obtienen usuarios y tokens de prueba, mediante variables de entorno."
+    }
+  ],
+  "preguntas_po": [
+    {
+      "id": "[P01]",
+      "pregunta": "¿Qué código responde GET /tasks/{id} cuando la tarea no existe? A: prevalece RN-02 (404). B: prevalece el contrato (400).",
+      "impacto_pruebas": "Bloquea el caso negativo de tarea inexistente."
+    },
+    {
+      "id": "[P02]",
+      "pregunta": "¿DELETE /tasks/{id} forma parte de esta versión? A: se agrega al contrato con el 204 de RN-03. B: se retira RN-03.",
+      "impacto_pruebas": "Bloquea la validación de contrato de la eliminación."
+    },
+    {
+      "id": "[P03]",
+      "pregunta": "¿Qué responde DELETE /tasks/{id} si la tarea no existe o pertenece a otro usuario? A: se extienden las respuestas confirmadas para GET. B: el PO declara respuestas propias.",
+      "impacto_pruebas": "Bloquea los casos negativos y de autorización de la eliminación."
+    },
+    {
+      "id": "[P04]",
+      "pregunta": "¿Qué valor toma status si no se envía al crear? A: un valor del enum declarado por defecto. B: status pasa a ser obligatorio.",
+      "impacto_pruebas": "Bloquea la verificación del cuerpo al crear sin status."
+    },
+    {
+      "id": "[P05]",
+      "pregunta": "¿Qué estructura tienen las respuestas de error y qué se considera traza interna? A: esquema de error en el contrato. B: errores sin cuerpo.",
+      "impacto_pruebas": "RS-03 queda sin criterio exacto de verificación."
+    },
+    {
+      "id": "[P06]",
+      "pregunta": "¿Qué responde GET /tasks/{id} si id no es un entero? A: una respuesta específica en el contrato. B: la misma respuesta que una tarea inexistente.",
+      "impacto_pruebas": "Bloquea el caso negativo de formato de id."
+    },
+    {
+      "id": "[P07]",
+      "pregunta": "¿Qué prioridad tiene cada regla en esta versión? A: todas son obligatorias. B: el PO asigna una prioridad a cada regla.",
+      "impacto_pruebas": "El backlog queda sin prioridad MoSCoW y el orden se decide por valor e ID."
+    }
+  ]
+}

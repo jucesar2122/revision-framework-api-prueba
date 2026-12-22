@@ -1,0 +1,2226 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\PC 2026\\projects\\Revision Framework API\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\playwright.config.ts",
+    "rootDir": "C:/Users/PC 2026/projects/Revision Framework API/tests/api",
+    "failOnFlakyTests": false,
+    "forbidOnly": true,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 2
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/PC 2026/projects/Revision Framework API/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/PC 2026/projects/Revision Framework API/tests/api",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 2
+        },
+        "name": "",
+        "testDir": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api",
+        "snapshotDir": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {},
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "consultar-tarea.spec.ts",
+      "file": "consultar-tarea.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "US-02 Consultar una tarea por ID",
+          "file": "consultar-tarea.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-009 - Consultar una tarea propia",
+              "ok": true,
+              "tags": [
+                "TC-009",
+                "api",
+                "smoke",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 151,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.511Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-1e2083cf24fd28ec5782",
+              "file": "consultar-tarea.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-010 - Responder 404 al consultar una tarea inexistente",
+              "ok": false,
+              "tags": [
+                "TC-010",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "limpieza pendiente",
+                      "description": "id 1: DELETE respondió 403"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 114,
+                      "error": {
+                        "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m",
+                        "stack": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\consultar-tarea.spec.ts:21:5",
+                        "location": {
+                          "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                          "column": 48,
+                          "line": 12
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\src\\fixtures\\verificaciones.ts:12\n\n \u001b[90m 10 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(hallazgosDelError(respuesta\u001b[33m.\u001b[39mtexto\u001b[33m,\u001b[39m titulosAjenos)\u001b[33m,\u001b[39m \u001b[32m`Contenido de la respuesta ${respuesta.estado}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   expect(respuesta\u001b[33m.\u001b[39mestado\u001b[33m,\u001b[39m \u001b[32m'Código de estado'\u001b[39m)\u001b[33m.\u001b[39mtoBe(esperado)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m }\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m/** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                            "column": 48,
+                            "line": 12
+                          },
+                          "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n\n   at ..\\..\\src\\fixtures\\verificaciones.ts:12\n\n  10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);\n  11 |   }\n> 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);\n     |                                                ^\n  13 | }\n  14 |\n  15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\consultar-tarea.spec.ts:21:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.459Z",
+                      "annotations": [
+                        {
+                          "type": "limpieza pendiente",
+                          "description": "id 1: DELETE respondió 403"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results\\consultar-tarea-US-02-Cons-fb37c-ultar-una-tarea-inexistente\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                        "column": 48,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-b2d4be10bf3c560b5346",
+              "file": "consultar-tarea.spec.ts",
+              "line": 16,
+              "column": 3
+            },
+            {
+              "title": "TC-011 - Impedir la consulta de una tarea ajena",
+              "ok": true,
+              "tags": [
+                "TC-011",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 92,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:33.826Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-afa932bf26df6f666357",
+              "file": "consultar-tarea.spec.ts",
+              "line": 24,
+              "column": 3
+            },
+            {
+              "title": "TC-012 - Rechazar la consulta sin un token válido [sin encabezado Authorization]",
+              "ok": true,
+              "tags": [
+                "TC-012",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 16,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.712Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-f0eb86add08448241b07",
+              "file": "consultar-tarea.spec.ts",
+              "line": 33,
+              "column": 5
+            },
+            {
+              "title": "TC-012 - Rechazar la consulta sin un token válido [credencial inválida]",
+              "ok": true,
+              "tags": [
+                "TC-012",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 14,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.737Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-2028cd6e6aea83411728",
+              "file": "consultar-tarea.spec.ts",
+              "line": 33,
+              "column": 5
+            },
+            {
+              "title": "TC-012 - Rechazar la consulta sin un token válido [credencial vencida]",
+              "ok": true,
+              "tags": [
+                "TC-012",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.758Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-a436c60a6be0c2bdbdf4",
+              "file": "consultar-tarea.spec.ts",
+              "line": 33,
+              "column": 5
+            },
+            {
+              "title": "TC-013 - Rechazar la consulta con un id que no es entero [abc]",
+              "ok": true,
+              "tags": [
+                "TC-013",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.777Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-ef97dd7224caf2649b18",
+              "file": "consultar-tarea.spec.ts",
+              "line": 43,
+              "column": 5
+            },
+            {
+              "title": "TC-013 - Rechazar la consulta con un id que no es entero [1.5]",
+              "ok": true,
+              "tags": [
+                "TC-013",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 5,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.797Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bc0dcc5da608f2565d91-7785e1c33fb8ef65ccb6",
+              "file": "consultar-tarea.spec.ts",
+              "line": 43,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "contenido-errores.spec.ts",
+      "file": "contenido-errores.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "US-04 Recibir errores sin datos internos",
+          "file": "contenido-errores.spec.ts",
+          "line": 22,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-019 - Revisar el contenido de los errores 400 [POST /tasks sin title]",
+              "ok": true,
+              "tags": [
+                "TC-019",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.815Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-26f25c07d444f800af31",
+              "file": "contenido-errores.spec.ts",
+              "line": 24,
+              "column": 5
+            },
+            {
+              "title": "TC-019 - Revisar el contenido de los errores 400 [GET /tasks/{id} con id abc]",
+              "ok": true,
+              "tags": [
+                "TC-019",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 7,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.832Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-f73900ca3bc24fcff2b6",
+              "file": "contenido-errores.spec.ts",
+              "line": 24,
+              "column": 5
+            },
+            {
+              "title": "TC-019 - Revisar el contenido de los errores 400 [DELETE /tasks/{id} con id abc]",
+              "ok": true,
+              "tags": [
+                "TC-019",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.879Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-fd2d491d7378e095baea",
+              "file": "contenido-errores.spec.ts",
+              "line": 24,
+              "column": 5
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [POST /tasks, sin encabezado Authorization]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.891Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-6d02b79d07b80c9a92da",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [POST /tasks, credencial inválida]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 11,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.910Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-f4ef9de9e0d7e9cddb0f",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [POST /tasks, credencial vencida]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.927Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-bb7e82d84dc582346b94",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [GET /tasks/{id}, sin encabezado Authorization]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.951Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-666ff4c171596af019e7",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [GET /tasks/{id}, credencial inválida]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.967Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-80df60213b9f0feddcf8",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [GET /tasks/{id}, credencial vencida]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.983Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-ee2068cd88d68dfcad1d",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [DELETE /tasks/{id}, sin encabezado Authorization]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 9,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:31.999Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-f3983c737f18e1e363bb",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [DELETE /tasks/{id}, credencial inválida]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 8,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:32.013Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-c9bc09ed6577e9cac96e",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-020 - Revisar el contenido de los errores 401 [DELETE /tasks/{id}, credencial vencida]",
+              "ok": true,
+              "tags": [
+                "TC-020",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 17,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:32.029Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-485a8220e7b65b15edc1",
+              "file": "contenido-errores.spec.ts",
+              "line": 34,
+              "column": 7
+            },
+            {
+              "title": "TC-021 - Revisar el contenido de los errores 403 [GET /tasks/{id}]",
+              "ok": true,
+              "tags": [
+                "TC-021",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:32.054Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-be94697af19312630730",
+              "file": "contenido-errores.spec.ts",
+              "line": 46,
+              "column": 5
+            },
+            {
+              "title": "TC-021 - Revisar el contenido de los errores 403 [DELETE /tasks/{id}]",
+              "ok": true,
+              "tags": [
+                "TC-021",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 13,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:32.074Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-ce40288ec4cd705358a5",
+              "file": "contenido-errores.spec.ts",
+              "line": 46,
+              "column": 5
+            },
+            {
+              "title": "TC-022 - Revisar el contenido de los errores 404 [GET /tasks/{id}]",
+              "ok": false,
+              "tags": [
+                "TC-022",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "limpieza pendiente",
+                      "description": "id 17: DELETE respondió 403"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 35,
+                      "error": {
+                        "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m",
+                        "stack": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at verificarError (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:26:3)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\contenido-errores.spec.ts:61:7",
+                        "location": {
+                          "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                          "column": 48,
+                          "line": 12
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\src\\fixtures\\verificaciones.ts:12\n\n \u001b[90m 10 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(hallazgosDelError(respuesta\u001b[33m.\u001b[39mtexto\u001b[33m,\u001b[39m titulosAjenos)\u001b[33m,\u001b[39m \u001b[32m`Contenido de la respuesta ${respuesta.estado}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   expect(respuesta\u001b[33m.\u001b[39mestado\u001b[33m,\u001b[39m \u001b[32m'Código de estado'\u001b[39m)\u001b[33m.\u001b[39mtoBe(esperado)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m }\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m/** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                            "column": 48,
+                            "line": 12
+                          },
+                          "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n\n   at ..\\..\\src\\fixtures\\verificaciones.ts:12\n\n  10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);\n  11 |   }\n> 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);\n     |                                                ^\n  13 | }\n  14 |\n  15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at verificarError (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:26:3)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\contenido-errores.spec.ts:61:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:32.092Z",
+                      "annotations": [
+                        {
+                          "type": "limpieza pendiente",
+                          "description": "id 17: DELETE respondió 403"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results\\contenido-errores-US-04-Re-3534c-s-errores-404-GET-tasks-id-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                        "column": 48,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-7bb1226a10c37133449c",
+              "file": "contenido-errores.spec.ts",
+              "line": 56,
+              "column": 5
+            },
+            {
+              "title": "TC-022 - Revisar el contenido de los errores 404 [DELETE /tasks/{id}]",
+              "ok": false,
+              "tags": [
+                "TC-022",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "should"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "limpieza pendiente",
+                      "description": "id 24: DELETE respondió 403"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 128,
+                      "error": {
+                        "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m",
+                        "stack": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at verificarError (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:26:3)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\contenido-errores.spec.ts:61:7",
+                        "location": {
+                          "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                          "column": 48,
+                          "line": 12
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\src\\fixtures\\verificaciones.ts:12\n\n \u001b[90m 10 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(hallazgosDelError(respuesta\u001b[33m.\u001b[39mtexto\u001b[33m,\u001b[39m titulosAjenos)\u001b[33m,\u001b[39m \u001b[32m`Contenido de la respuesta ${respuesta.estado}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   expect(respuesta\u001b[33m.\u001b[39mestado\u001b[33m,\u001b[39m \u001b[32m'Código de estado'\u001b[39m)\u001b[33m.\u001b[39mtoBe(esperado)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m }\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m/** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                            "column": 48,
+                            "line": 12
+                          },
+                          "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n\n   at ..\\..\\src\\fixtures\\verificaciones.ts:12\n\n  10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);\n  11 |   }\n> 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);\n     |                                                ^\n  13 | }\n  14 |\n  15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at verificarError (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:26:3)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\contenido-errores.spec.ts:61:7"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.178Z",
+                      "annotations": [
+                        {
+                          "type": "limpieza pendiente",
+                          "description": "id 24: DELETE respondió 403"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results\\contenido-errores-US-04-Re-ba736-rrores-404-DELETE-tasks-id-\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                        "column": 48,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "8be16ae919f8ad4e220e-a98b0b34e3f49dd17581",
+              "file": "contenido-errores.spec.ts",
+              "line": 56,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "crear-tarea.spec.ts",
+      "file": "crear-tarea.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "US-01 Crear una tarea",
+          "file": "crear-tarea.spec.ts",
+          "line": 5,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-001 - Crear una tarea con title y status válidos [pending]",
+              "ok": true,
+              "tags": [
+                "TC-001",
+                "api",
+                "smoke",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 22,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:33.978Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-0eeabc91add9b0c2b79a",
+              "file": "crear-tarea.spec.ts",
+              "line": 7,
+              "column": 5
+            },
+            {
+              "title": "TC-001 - Crear una tarea con title y status válidos [done]",
+              "ok": true,
+              "tags": [
+                "TC-001",
+                "api",
+                "smoke",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 15,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.007Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-1f668849a86d90dc4047",
+              "file": "crear-tarea.spec.ts",
+              "line": 7,
+              "column": 5
+            },
+            {
+              "title": "TC-002 - Crear una tarea con title en los límites válidos [3 caracteres]",
+              "ok": true,
+              "tags": [
+                "TC-002",
+                "api",
+                "regression",
+                "positive",
+                "boundary",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 18,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.028Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-3562f685bd72edad3066",
+              "file": "crear-tarea.spec.ts",
+              "line": 20,
+              "column": 5
+            },
+            {
+              "title": "TC-002 - Crear una tarea con title en los límites válidos [80 caracteres]",
+              "ok": true,
+              "tags": [
+                "TC-002",
+                "api",
+                "regression",
+                "positive",
+                "boundary",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 16,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.051Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-473f4f72b57a3ecbb7aa",
+              "file": "crear-tarea.spec.ts",
+              "line": 20,
+              "column": 5
+            },
+            {
+              "title": "TC-003 - Rechazar la creación sin title",
+              "ok": true,
+              "tags": [
+                "TC-003",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 7,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.075Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-af3b7284165d04bff0b3",
+              "file": "crear-tarea.spec.ts",
+              "line": 31,
+              "column": 3
+            },
+            {
+              "title": "TC-004 - Rechazar un title fuera de los límites [2 caracteres]",
+              "ok": true,
+              "tags": [
+                "TC-004",
+                "api",
+                "regression",
+                "negative",
+                "boundary",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 4,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.110Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-803d79c0103e9fa180ce",
+              "file": "crear-tarea.spec.ts",
+              "line": 39,
+              "column": 5
+            },
+            {
+              "title": "TC-004 - Rechazar un title fuera de los límites [81 caracteres]",
+              "ok": true,
+              "tags": [
+                "TC-004",
+                "api",
+                "regression",
+                "negative",
+                "boundary",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.119Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-639648123ddc4aac25db",
+              "file": "crear-tarea.spec.ts",
+              "line": 39,
+              "column": 5
+            },
+            {
+              "title": "TC-005 - Rechazar un title que no es texto",
+              "ok": true,
+              "tags": [
+                "TC-005",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 6,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.131Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-e3446c1297db2844c77b",
+              "file": "crear-tarea.spec.ts",
+              "line": 49,
+              "column": 3
+            },
+            {
+              "title": "TC-006 - Rechazar un status fuera del enum",
+              "ok": true,
+              "tags": [
+                "TC-006",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 5,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.142Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-240df494d322b1405344",
+              "file": "crear-tarea.spec.ts",
+              "line": 56,
+              "column": 3
+            },
+            {
+              "title": "TC-007 - Asignar pending cuando se omite status",
+              "ok": false,
+              "tags": [
+                "TC-007",
+                "api",
+                "regression",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 16,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"pending\"\u001b[39m\nReceived: \u001b[31m\"done\"\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"pending\"\u001b[39m\nReceived: \u001b[31m\"done\"\u001b[39m\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\crear-tarea.spec.ts:72:26",
+                        "location": {
+                          "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\crear-tarea.spec.ts",
+                          "column": 26,
+                          "line": 72
+                        },
+                        "snippet": " \u001b[90m 70 |\u001b[39m\n \u001b[90m 71 |\u001b[39m     \u001b[36mconst\u001b[39m tarea \u001b[33m=\u001b[39m verificarTarea(respuesta\u001b[33m,\u001b[39m \u001b[32m'POST /tasks'\u001b[39m\u001b[33m,\u001b[39m \u001b[35m201\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 72 |\u001b[39m     expect(tarea\u001b[33m.\u001b[39mstatus)\u001b[33m.\u001b[39mtoBe(\u001b[32m'pending'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 73 |\u001b[39m   })\u001b[33m;\u001b[39m\n \u001b[90m 74 |\u001b[39m\n \u001b[90m 75 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m acceso \u001b[36mof\u001b[39m \u001b[33mACCESOS_NO_VALIDOS\u001b[39m) {"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\crear-tarea.spec.ts",
+                            "column": 26,
+                            "line": 72
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m\"pending\"\u001b[39m\nReceived: \u001b[31m\"done\"\u001b[39m\n\n  70 |\n  71 |     const tarea = verificarTarea(respuesta, 'POST /tasks', 201);\n> 72 |     expect(tarea.status).toBe('pending');\n     |                          ^\n  73 |   });\n  74 |\n  75 |   for (const acceso of ACCESOS_NO_VALIDOS) {\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\crear-tarea.spec.ts:72:26"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:34.155Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results\\crear-tarea-US-01-Crear-un-0e632-ding-cuando-se-omite-status\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\crear-tarea.spec.ts",
+                        "column": 26,
+                        "line": 72
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-36537cbb838053b0f134",
+              "file": "crear-tarea.spec.ts",
+              "line": 65,
+              "column": 3
+            },
+            {
+              "title": "TC-008 - Rechazar la creación sin un token válido [sin encabezado Authorization]",
+              "ok": true,
+              "tags": [
+                "TC-008",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 87,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:36.223Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-5c17b6fa4d54ada1a3e3",
+              "file": "crear-tarea.spec.ts",
+              "line": 76,
+              "column": 5
+            },
+            {
+              "title": "TC-008 - Rechazar la creación sin un token válido [credencial inválida]",
+              "ok": true,
+              "tags": [
+                "TC-008",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 133,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:36.493Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-cca8db48185313279ae2",
+              "file": "crear-tarea.spec.ts",
+              "line": 76,
+              "column": 5
+            },
+            {
+              "title": "TC-008 - Rechazar la creación sin un token válido [credencial vencida]",
+              "ok": true,
+              "tags": [
+                "TC-008",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 13,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:36.376Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "472652fab436f1cac89e-ce86103a8f285231a97c",
+              "file": "crear-tarea.spec.ts",
+              "line": 76,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "eliminar-tarea.spec.ts",
+      "file": "eliminar-tarea.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "US-03 Eliminar una tarea propia",
+          "file": "eliminar-tarea.spec.ts",
+          "line": 4,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-014 - Eliminar una tarea propia",
+              "ok": false,
+              "tags": [
+                "TC-014",
+                "api",
+                "smoke",
+                "positive",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "limpieza pendiente",
+                      "description": "id 25: DELETE respondió 403"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 33,
+                      "error": {
+                        "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m",
+                        "stack": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\eliminar-tarea.spec.ts:12:5",
+                        "location": {
+                          "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                          "column": 48,
+                          "line": 12
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\src\\fixtures\\verificaciones.ts:12\n\n \u001b[90m 10 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(hallazgosDelError(respuesta\u001b[33m.\u001b[39mtexto\u001b[33m,\u001b[39m titulosAjenos)\u001b[33m,\u001b[39m \u001b[32m`Contenido de la respuesta ${respuesta.estado}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   expect(respuesta\u001b[33m.\u001b[39mestado\u001b[33m,\u001b[39m \u001b[32m'Código de estado'\u001b[39m)\u001b[33m.\u001b[39mtoBe(esperado)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m }\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m/** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                            "column": 48,
+                            "line": 12
+                          },
+                          "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n\n   at ..\\..\\src\\fixtures\\verificaciones.ts:12\n\n  10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);\n  11 |   }\n> 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);\n     |                                                ^\n  13 | }\n  14 |\n  15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\eliminar-tarea.spec.ts:12:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:36.411Z",
+                      "annotations": [
+                        {
+                          "type": "limpieza pendiente",
+                          "description": "id 25: DELETE respondió 403"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results\\eliminar-tarea-US-03-Elimi-be345---Eliminar-una-tarea-propia\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                        "column": 48,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-aa330cd2b134a6b5cc75",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 5,
+              "column": 3
+            },
+            {
+              "title": "TC-015 - Responder 404 al eliminar una tarea inexistente",
+              "ok": false,
+              "tags": [
+                "TC-015",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "limpieza pendiente",
+                      "description": "id 30: DELETE respondió 403"
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 1,
+                      "status": "failed",
+                      "duration": 115,
+                      "error": {
+                        "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m",
+                        "stack": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\eliminar-tarea.spec.ts:20:5",
+                        "location": {
+                          "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                          "column": 48,
+                          "line": 12
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\..\\src\\fixtures\\verificaciones.ts:12\n\n \u001b[90m 10 |\u001b[39m     expect\u001b[33m.\u001b[39msoft(hallazgosDelError(respuesta\u001b[33m.\u001b[39mtexto\u001b[33m,\u001b[39m titulosAjenos)\u001b[33m,\u001b[39m \u001b[32m`Contenido de la respuesta ${respuesta.estado}`\u001b[39m)\u001b[33m.\u001b[39mtoEqual([])\u001b[33m;\u001b[39m\n \u001b[90m 11 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 12 |\u001b[39m   expect(respuesta\u001b[33m.\u001b[39mestado\u001b[33m,\u001b[39m \u001b[32m'Código de estado'\u001b[39m)\u001b[33m.\u001b[39mtoBe(esperado)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 13 |\u001b[39m }\n \u001b[90m 14 |\u001b[39m\n \u001b[90m 15 |\u001b[39m \u001b[90m/** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                            "column": 48,
+                            "line": 12
+                          },
+                          "message": "Error: Código de estado\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m404\u001b[39m\nReceived: \u001b[31m403\u001b[39m\n\n   at ..\\..\\src\\fixtures\\verificaciones.ts:12\n\n  10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);\n  11 |   }\n> 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);\n     |                                                ^\n  13 | }\n  14 |\n  15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */\n    at verificarCodigo (C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts:12:48)\n    at C:\\Users\\PC 2026\\projects\\Revision Framework API\\tests\\api\\eliminar-tarea.spec.ts:20:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:38.732Z",
+                      "annotations": [
+                        {
+                          "type": "limpieza pendiente",
+                          "description": "id 30: DELETE respondió 403"
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\test-results\\eliminar-tarea-US-03-Elimi-b1216-minar-una-tarea-inexistente\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\PC 2026\\projects\\Revision Framework API\\src\\fixtures\\verificaciones.ts",
+                        "column": 48,
+                        "line": 12
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-43ee1e43e794525f48a0",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 15,
+              "column": 3
+            },
+            {
+              "title": "TC-016 - Impedir la eliminación de una tarea ajena",
+              "ok": true,
+              "tags": [
+                "TC-016",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 61,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:36.796Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-623db84ce6bfed8732bb",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 23,
+              "column": 3
+            },
+            {
+              "title": "TC-017 - Rechazar la eliminación sin un token válido [sin encabezado Authorization]",
+              "ok": true,
+              "tags": [
+                "TC-017",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 22,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:36.978Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-264d0930e181fb12b1dd",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "TC-017 - Rechazar la eliminación sin un token válido [credencial inválida]",
+              "ok": true,
+              "tags": [
+                "TC-017",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 24,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:37.008Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-c28ba94132fdd440dcf3",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "TC-017 - Rechazar la eliminación sin un token válido [credencial vencida]",
+              "ok": true,
+              "tags": [
+                "TC-017",
+                "api",
+                "security",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 26,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:37.043Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-4a3ee0046ba4e19a6949",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 34,
+              "column": 5
+            },
+            {
+              "title": "TC-018 - Rechazar la eliminación con un id que no es entero [abc]",
+              "ok": true,
+              "tags": [
+                "TC-018",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:37.078Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-d741de6dafda9ced05c3",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 46,
+              "column": 5
+            },
+            {
+              "title": "TC-018 - Rechazar la eliminación con un id que no es entero [1.5]",
+              "ok": true,
+              "tags": [
+                "TC-018",
+                "api",
+                "regression",
+                "negative",
+                "must"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 5,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 10,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-22T21:38:37.090Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "bbe2a8f0d351203ef321-9d6b0eea9d081d56c7cd",
+              "file": "eliminar-tarea.spec.ts",
+              "line": 46,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-22T21:38:29.319Z",
+    "duration": 9704.115000000002,
+    "expected": 39,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  }
+}

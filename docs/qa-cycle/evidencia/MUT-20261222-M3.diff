@@ -1,0 +1,37 @@
+--- simulador/servidor.mjs
++++ mutantes/M3-404-y-pending.mjs
+@@ -1,4 +1,6 @@
+ /**
++ * COPIA M3 CON DEFECTO INTENCIONAL (404-y-pending). Solo sirve para medir detección.
++ *
+  * Simulador local del Gestor de Tareas. No es la API real.
+  *
+  * Del contrato (docs/openapi.yaml) salen las rutas, la validación de datos, el valor por defecto
+@@ -50,7 +52,8 @@
+ function tareaPropia(usuario, id) {
+   const tarea = tareas.get(id);
+   if (!tarea) {
+-    throw new ErrorApi(404, 'Tarea no encontrada');
++    // DEFECTO M3a: 403 en lugar de 404.
++    throw new ErrorApi(403, 'Tarea no encontrada');
+   }
+   if (tarea.dueno !== usuario) {
+     throw new ErrorApi(403, 'Sin permisos sobre la tarea');
+@@ -118,6 +121,10 @@
+   } catch {
+     throw new ErrorApi(400, 'Datos inválidos');
+   }
++  // DEFECTO M3b: status omitido queda en done.
++  if (datos && typeof datos === 'object' && datos.status === undefined) {
++    datos.status = 'done';
++  }
+   if (!validar(datos)) {
+     throw new ErrorApi(400, 'Datos inválidos');
+   }
+@@ -167,5 +174,5 @@
+ });
+ 
+ servidor.listen(Number(base.port || 80), 'localhost', () => {
+-  console.log(`SIMULADOR LOCAL en ${base.origin}, contrato ${contrato.info.version}`);
++  console.log(`COPIA M3 CON DEFECTO INTENCIONAL en ${base.origin}, contrato ${contrato.info.version}`);
+ });

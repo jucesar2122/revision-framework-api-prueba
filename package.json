@@ -1,0 +1,16 @@
+{
+  "name": "revision-framework-api",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^24.10.1",
+    "ajv": "^8.17.1",
+    "typescript": "^5.9.3",
+    "yaml": "^2.8.1"
+  }
+}

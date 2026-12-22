@@ -1,0 +1,162 @@
+
+Running 45 tests using 2 workers
+
+  ok  1 tests\api\consultar-tarea.spec.ts:5:3 › US-02 Consultar una tarea por ID › TC-009 - Consultar una tarea propia @TC-009 @api @smoke @positive @must (154ms)
+  x   3 tests\api\consultar-tarea.spec.ts:24:3 › US-02 Consultar una tarea por ID › TC-011 - Impedir la consulta de una tarea ajena @TC-011 @api @smoke @security @regression @negative @must (23ms)
+  ok  2 tests\api\consultar-tarea.spec.ts:16:3 › US-02 Consultar una tarea por ID › TC-010 - Responder 404 al consultar una tarea inexistente @TC-010 @api @regression @negative @must (155ms)
+  ok  4 tests\api\consultar-tarea.spec.ts:33:5 › US-02 Consultar una tarea por ID › TC-012 - Rechazar la consulta sin un token válido [credencial inválida] @TC-012 @api @security @regression @negative @must (16ms)
+  ok  5 tests\api\consultar-tarea.spec.ts:33:5 › US-02 Consultar una tarea por ID › TC-012 - Rechazar la consulta sin un token válido [credencial vencida] @TC-012 @api @security @regression @negative @must (16ms)
+  ok  6 tests\api\consultar-tarea.spec.ts:43:5 › US-02 Consultar una tarea por ID › TC-013 - Rechazar la consulta con un id que no es entero [abc] @TC-013 @api @regression @negative @must (9ms)
+  ok  7 tests\api\consultar-tarea.spec.ts:43:5 › US-02 Consultar una tarea por ID › TC-013 - Rechazar la consulta con un id que no es entero [1.5] @TC-013 @api @regression @negative @must (8ms)
+  ok  8 tests\api\contenido-errores.spec.ts:24:5 › US-04 Recibir errores sin datos internos › TC-019 - Revisar el contenido de los errores 400 [POST /tasks sin title] @TC-019 @api @security @regression @negative @should (10ms)
+  ok  9 tests\api\contenido-errores.spec.ts:24:5 › US-04 Recibir errores sin datos internos › TC-019 - Revisar el contenido de los errores 400 [GET /tasks/{id} con id abc] @TC-019 @api @security @regression @negative @should (6ms)
+  ok 10 tests\api\contenido-errores.spec.ts:24:5 › US-04 Recibir errores sin datos internos › TC-019 - Revisar el contenido de los errores 400 [DELETE /tasks/{id} con id abc] @TC-019 @api @security @regression @negative @should (9ms)
+  ok 11 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [POST /tasks, sin encabezado Authorization] @TC-020 @api @security @regression @negative @should (20ms)
+  ok 12 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [POST /tasks, credencial inválida] @TC-020 @api @security @regression @negative @should (27ms)
+  ok 13 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [POST /tasks, credencial vencida] @TC-020 @api @security @regression @negative @should (14ms)
+  ok 14 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [GET /tasks/{id}, sin encabezado Authorization] @TC-020 @api @security @regression @negative @should (12ms)
+  ok 15 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [GET /tasks/{id}, credencial inválida] @TC-020 @api @security @regression @negative @should (11ms)
+  ok 16 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [GET /tasks/{id}, credencial vencida] @TC-020 @api @security @regression @negative @should (11ms)
+  ok 17 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [DELETE /tasks/{id}, sin encabezado Authorization] @TC-020 @api @security @regression @negative @should (11ms)
+  ok 18 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [DELETE /tasks/{id}, credencial inválida] @TC-020 @api @security @regression @negative @should (12ms)
+  ok 19 tests\api\contenido-errores.spec.ts:34:7 › US-04 Recibir errores sin datos internos › TC-020 - Revisar el contenido de los errores 401 [DELETE /tasks/{id}, credencial vencida] @TC-020 @api @security @regression @negative @should (9ms)
+  x  20 tests\api\contenido-errores.spec.ts:46:5 › US-04 Recibir errores sin datos internos › TC-021 - Revisar el contenido de los errores 403 [GET /tasks/{id}] @TC-021 @api @security @regression @negative @should (19ms)
+  ok 21 tests\api\consultar-tarea.spec.ts:33:5 › US-02 Consultar una tarea por ID › TC-012 - Rechazar la consulta sin un token válido [sin encabezado Authorization] @TC-012 @api @security @regression @negative @must (104ms)
+  ok 22 tests\api\contenido-errores.spec.ts:56:5 › US-04 Recibir errores sin datos internos › TC-022 - Revisar el contenido de los errores 404 [GET /tasks/{id}] @TC-022 @api @security @regression @negative @should (26ms)
+  ok 23 tests\api\contenido-errores.spec.ts:56:5 › US-04 Recibir errores sin datos internos › TC-022 - Revisar el contenido de los errores 404 [DELETE /tasks/{id}] @TC-022 @api @security @regression @negative @should (19ms)
+  ok 24 tests\api\crear-tarea.spec.ts:7:5 › US-01 Crear una tarea › TC-001 - Crear una tarea con title y status válidos [pending] @TC-001 @api @smoke @positive @must (29ms)
+  ok 25 tests\api\crear-tarea.spec.ts:7:5 › US-01 Crear una tarea › TC-001 - Crear una tarea con title y status válidos [done] @TC-001 @api @smoke @positive @must (14ms)
+  ok 26 tests\api\crear-tarea.spec.ts:20:5 › US-01 Crear una tarea › TC-002 - Crear una tarea con title en los límites válidos [3 caracteres] @TC-002 @api @regression @positive @boundary @must (13ms)
+  ok 27 tests\api\crear-tarea.spec.ts:20:5 › US-01 Crear una tarea › TC-002 - Crear una tarea con title en los límites válidos [80 caracteres] @TC-002 @api @regression @positive @boundary @must (12ms)
+  ok 28 tests\api\crear-tarea.spec.ts:31:3 › US-01 Crear una tarea › TC-003 - Rechazar la creación sin title @TC-003 @api @regression @negative @must (8ms)
+  ok 29 tests\api\crear-tarea.spec.ts:39:5 › US-01 Crear una tarea › TC-004 - Rechazar un title fuera de los límites [2 caracteres] @TC-004 @api @regression @negative @boundary @must (6ms)
+  ok 30 tests\api\crear-tarea.spec.ts:39:5 › US-01 Crear una tarea › TC-004 - Rechazar un title fuera de los límites [81 caracteres] @TC-004 @api @regression @negative @boundary @must (5ms)
+  ok 31 tests\api\crear-tarea.spec.ts:49:3 › US-01 Crear una tarea › TC-005 - Rechazar un title que no es texto @TC-005 @api @regression @negative @must (6ms)
+  ok 32 tests\api\crear-tarea.spec.ts:56:3 › US-01 Crear una tarea › TC-006 - Rechazar un status fuera del enum @TC-006 @api @regression @negative @must (5ms)
+  ok 33 tests\api\crear-tarea.spec.ts:65:3 › US-01 Crear una tarea › TC-007 - Asignar pending cuando se omite status @TC-007 @api @regression @positive @must (16ms)
+  ok 34 tests\api\crear-tarea.spec.ts:76:5 › US-01 Crear una tarea › TC-008 - Rechazar la creación sin un token válido [sin encabezado Authorization] @TC-008 @api @security @regression @negative @must (4ms)
+  ok 35 tests\api\crear-tarea.spec.ts:76:5 › US-01 Crear una tarea › TC-008 - Rechazar la creación sin un token válido [credencial inválida] @TC-008 @api @security @regression @negative @must (4ms)
+  ok 37 tests\api\crear-tarea.spec.ts:76:5 › US-01 Crear una tarea › TC-008 - Rechazar la creación sin un token válido [credencial vencida] @TC-008 @api @security @regression @negative @must (5ms)
+  ok 38 tests\api\eliminar-tarea.spec.ts:5:3 › US-03 Eliminar una tarea propia › TC-014 - Eliminar una tarea propia @TC-014 @api @smoke @positive @must (17ms)
+  ok 39 tests\api\eliminar-tarea.spec.ts:15:3 › US-03 Eliminar una tarea propia › TC-015 - Responder 404 al eliminar una tarea inexistente @TC-015 @api @regression @negative @must (14ms)
+  x  40 tests\api\eliminar-tarea.spec.ts:23:3 › US-03 Eliminar una tarea propia › TC-016 - Impedir la eliminación de una tarea ajena @TC-016 @api @security @regression @negative @must (20ms)
+  x  36 tests\api\contenido-errores.spec.ts:46:5 › US-04 Recibir errores sin datos internos › TC-021 - Revisar el contenido de los errores 403 [DELETE /tasks/{id}] @TC-021 @api @security @regression @negative @should (114ms)
+  ok 41 tests\api\eliminar-tarea.spec.ts:34:5 › US-03 Eliminar una tarea propia › TC-017 - Rechazar la eliminación sin un token válido [sin encabezado Authorization] @TC-017 @api @security @regression @negative @must (115ms)
+  ok 42 tests\api\eliminar-tarea.spec.ts:34:5 › US-03 Eliminar una tarea propia › TC-017 - Rechazar la eliminación sin un token válido [credencial inválida] @TC-017 @api @security @regression @negative @must (121ms)
+  ok 43 tests\api\eliminar-tarea.spec.ts:34:5 › US-03 Eliminar una tarea propia › TC-017 - Rechazar la eliminación sin un token válido [credencial vencida] @TC-017 @api @security @regression @negative @must (24ms)
+  ok 44 tests\api\eliminar-tarea.spec.ts:46:5 › US-03 Eliminar una tarea propia › TC-018 - Rechazar la eliminación con un id que no es entero [abc] @TC-018 @api @regression @negative @must (11ms)
+  ok 45 tests\api\eliminar-tarea.spec.ts:46:5 › US-03 Eliminar una tarea propia › TC-018 - Rechazar la eliminación con un id que no es entero [1.5] @TC-018 @api @regression @negative @must (5ms)
+
+
+  1) tests\api\consultar-tarea.spec.ts:24:3 › US-02 Consultar una tarea por ID › TC-011 - Impedir la consulta de una tarea ajena @TC-011 @api @smoke @security @regression @negative @must 
+
+    Error: Código de estado
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 200
+
+       at ..\..\src\fixtures\verificaciones.ts:12
+
+      10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);
+      11 |   }
+    > 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);
+         |                                                ^
+      13 | }
+      14 |
+      15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */
+        at verificarCodigo (C:\Users\PC 2026\projects\Revision Framework API\src\fixtures\verificaciones.ts:12:48)
+        at C:\Users\PC 2026\projects\Revision Framework API\tests\api\consultar-tarea.spec.ts:29:5
+
+    Error Context: test-results\consultar-tarea-US-02-Cons-9d47c-consulta-de-una-tarea-ajena\error-context.md
+
+  2) tests\api\contenido-errores.spec.ts:46:5 › US-04 Recibir errores sin datos internos › TC-021 - Revisar el contenido de los errores 403 [GET /tasks/{id}] @TC-021 @api @security @regression @negative @should 
+
+    Error: Código de estado
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 200
+
+       at ..\..\src\fixtures\verificaciones.ts:12
+
+      10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);
+      11 |   }
+    > 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);
+         |                                                ^
+      13 | }
+      14 |
+      15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */
+        at verificarCodigo (C:\Users\PC 2026\projects\Revision Framework API\src\fixtures\verificaciones.ts:12:48)
+        at verificarError (C:\Users\PC 2026\projects\Revision Framework API\src\fixtures\verificaciones.ts:26:3)
+        at C:\Users\PC 2026\projects\Revision Framework API\tests\api\contenido-errores.spec.ts:51:7
+
+    Error Context: test-results\contenido-errores-US-04-Re-30044-s-errores-403-GET-tasks-id-\error-context.md
+
+  3) tests\api\contenido-errores.spec.ts:46:5 › US-04 Recibir errores sin datos internos › TC-021 - Revisar el contenido de los errores 403 [DELETE /tasks/{id}] @TC-021 @api @security @regression @negative @should 
+
+    Error: Código de estado
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 204
+
+       at ..\..\src\fixtures\verificaciones.ts:12
+
+      10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);
+      11 |   }
+    > 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);
+         |                                                ^
+      13 | }
+      14 |
+      15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */
+        at verificarCodigo (C:\Users\PC 2026\projects\Revision Framework API\src\fixtures\verificaciones.ts:12:48)
+        at verificarError (C:\Users\PC 2026\projects\Revision Framework API\src\fixtures\verificaciones.ts:26:3)
+        at C:\Users\PC 2026\projects\Revision Framework API\tests\api\contenido-errores.spec.ts:51:7
+
+    Error Context: test-results\contenido-errores-US-04-Re-f4926-rrores-403-DELETE-tasks-id-\error-context.md
+
+  4) tests\api\eliminar-tarea.spec.ts:23:3 › US-03 Eliminar una tarea propia › TC-016 - Impedir la eliminación de una tarea ajena @TC-016 @api @security @regression @negative @must 
+
+    Error: Código de estado
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 204
+
+       at ..\..\src\fixtures\verificaciones.ts:12
+
+      10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);
+      11 |   }
+    > 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);
+         |                                                ^
+      13 | }
+      14 |
+      15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */
+        at verificarCodigo (C:\Users\PC 2026\projects\Revision Framework API\src\fixtures\verificaciones.ts:12:48)
+        at C:\Users\PC 2026\projects\Revision Framework API\tests\api\eliminar-tarea.spec.ts:27:5
+
+    Error Context: test-results\eliminar-tarea-US-03-Elimi-1d8b6-minación-de-una-tarea-ajena\error-context.md
+
+  4 failed
+    tests\api\consultar-tarea.spec.ts:24:3 › US-02 Consultar una tarea por ID › TC-011 - Impedir la consulta de una tarea ajena @TC-011 @api @smoke @security @regression @negative @must 
+    tests\api\contenido-errores.spec.ts:46:5 › US-04 Recibir errores sin datos internos › TC-021 - Revisar el contenido de los errores 403 [GET /tasks/{id}] @TC-021 @api @security @regression @negative @should 
+    tests\api\contenido-errores.spec.ts:46:5 › US-04 Recibir errores sin datos internos › TC-021 - Revisar el contenido de los errores 403 [DELETE /tasks/{id}] @TC-021 @api @security @regression @negative @should 
+    tests\api\eliminar-tarea.spec.ts:23:3 › US-03 Eliminar una tarea propia › TC-016 - Impedir la eliminación de una tarea ajena @TC-016 @api @security @regression @negative @must 
+  41 passed (8.0s)
+(node:11736) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23428) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:19116) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23176) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:22952) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:23080) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

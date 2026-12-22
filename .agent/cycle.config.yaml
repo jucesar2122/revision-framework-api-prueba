@@ -1,0 +1,20 @@
+project:
+  name: "Gestor de Tareas API (Prueba)"
+  target_url: "https://api-prueba.local"
+  stack: api-rest
+  pattern: "No declarado"
+  browsers: []
+  test_dir: "tests/api"
+  pages_dir: "No declarado"
+
+api:
+  validation_required: true
+  contract_path: "docs/openapi.yaml"
+  contract_format: "openapi-3"
+  contract_version: "1.0.0"
+
+security:
+  validation_required: true
+  authorized_scope: "Entorno local de prueba — endpoints /tasks"
+  authorized_by: "Julio Delamar"
+  auth_scheme: "bearer"

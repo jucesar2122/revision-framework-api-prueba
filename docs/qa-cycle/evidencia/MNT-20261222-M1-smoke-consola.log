@@ -1,0 +1,40 @@
+
+Running 5 tests using 2 workers
+
+  ok 1 tests\api\consultar-tarea.spec.ts:5:3 › US-02 Consultar una tarea por ID › TC-009 - Consultar una tarea propia @TC-009 @api @smoke @positive @must (108ms)
+  ok 3 tests\api\crear-tarea.spec.ts:7:5 › US-01 Crear una tarea › TC-001 - Crear una tarea con title y status válidos [pending] @TC-001 @api @smoke @positive @must (20ms)
+  ok 4 tests\api\crear-tarea.spec.ts:7:5 › US-01 Crear una tarea › TC-001 - Crear una tarea con title y status válidos [done] @TC-001 @api @smoke @positive @must (24ms)
+  x  2 tests\api\consultar-tarea.spec.ts:24:3 › US-02 Consultar una tarea por ID › TC-011 - Impedir la consulta de una tarea ajena @TC-011 @api @smoke @security @regression @negative @must (150ms)
+  ok 5 tests\api\eliminar-tarea.spec.ts:5:3 › US-03 Eliminar una tarea propia › TC-014 - Eliminar una tarea propia @TC-014 @api @smoke @positive @must (16ms)
+
+
+  1) tests\api\consultar-tarea.spec.ts:24:3 › US-02 Consultar una tarea por ID › TC-011 - Impedir la consulta de una tarea ajena @TC-011 @api @smoke @security @regression @negative @must 
+
+    Error: Código de estado
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 403
+    Received: 200
+
+       at ..\..\src\fixtures\verificaciones.ts:12
+
+      10 |     expect.soft(hallazgosDelError(respuesta.texto, titulosAjenos), `Contenido de la respuesta ${respuesta.estado}`).toEqual([]);
+      11 |   }
+    > 12 |   expect(respuesta.estado, 'Código de estado').toBe(esperado);
+         |                                                ^
+      13 | }
+      14 |
+      15 | /** Comprueba código, content-type y cuerpo contra el contrato, y devuelve la tarea recibida. */
+        at verificarCodigo (C:\Users\PC 2026\projects\Revision Framework API\src\fixtures\verificaciones.ts:12:48)
+        at C:\Users\PC 2026\projects\Revision Framework API\tests\api\consultar-tarea.spec.ts:29:5
+
+    Error Context: test-results\consultar-tarea-US-02-Cons-9d47c-consulta-de-una-tarea-ajena\error-context.md
+
+  1 failed
+    tests\api\consultar-tarea.spec.ts:24:3 › US-02 Consultar una tarea por ID › TC-011 - Impedir la consulta de una tarea ajena @TC-011 @api @smoke @security @regression @negative @must 
+  4 passed (3.0s)
+(node:292) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21932) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)

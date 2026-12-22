@@ -1,0 +1,26 @@
+--- simulador/servidor.mjs
++++ mutantes/M2-fuga-en-error.mjs
+@@ -1,4 +1,6 @@
+ /**
++ * COPIA M2 CON DEFECTO INTENCIONAL (fuga-en-error). Solo sirve para medir detección.
++ *
+  * Simulador local del Gestor de Tareas. No es la API real.
+  *
+  * Del contrato (docs/openapi.yaml) salen las rutas, la validación de datos, el valor por defecto
+@@ -50,7 +52,8 @@
+ function tareaPropia(usuario, id) {
+   const tarea = tareas.get(id);
+   if (!tarea) {
+-    throw new ErrorApi(404, 'Tarea no encontrada');
++    // DEFECTO M2: el error 404 expone SQL y traza.
++    throw new ErrorApi(404, 'SELECT id, title, status FROM tareas WHERE id = 1\n    at buscarTarea (repositorio.js:48:11)');
+   }
+   if (tarea.dueno !== usuario) {
+     throw new ErrorApi(403, 'Sin permisos sobre la tarea');
+@@ -167,5 +170,5 @@
+ });
+ 
+ servidor.listen(Number(base.port || 80), 'localhost', () => {
+-  console.log(`SIMULADOR LOCAL en ${base.origin}, contrato ${contrato.info.version}`);
++  console.log(`COPIA M2 CON DEFECTO INTENCIONAL en ${base.origin}, contrato ${contrato.info.version}`);
+ });

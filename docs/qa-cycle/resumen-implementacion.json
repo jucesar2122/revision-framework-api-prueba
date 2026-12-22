@@ -1,0 +1,203 @@
+{
+  "proyecto": "Gestor de Tareas API (Prueba)",
+  "modulo": "Tareas (/tasks)",
+  "fecha": "2026-12-22",
+  "stack": "Playwright + TypeScript",
+  "origen_stack": "entrada",
+  "casos_implementados": [
+    {
+      "id_caso": "TC-001",
+      "spec_file": "tests/api/crear-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-002",
+      "spec_file": "tests/api/crear-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-003",
+      "spec_file": "tests/api/crear-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-004",
+      "spec_file": "tests/api/crear-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-005",
+      "spec_file": "tests/api/crear-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-006",
+      "spec_file": "tests/api/crear-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-007",
+      "spec_file": "tests/api/crear-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-008",
+      "spec_file": "tests/api/crear-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-009",
+      "spec_file": "tests/api/consultar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-010",
+      "spec_file": "tests/api/consultar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-011",
+      "spec_file": "tests/api/consultar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-012",
+      "spec_file": "tests/api/consultar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-013",
+      "spec_file": "tests/api/consultar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-014",
+      "spec_file": "tests/api/eliminar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-015",
+      "spec_file": "tests/api/eliminar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-016",
+      "spec_file": "tests/api/eliminar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-017",
+      "spec_file": "tests/api/eliminar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-018",
+      "spec_file": "tests/api/eliminar-tarea.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-019",
+      "spec_file": "tests/api/contenido-errores.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-020",
+      "spec_file": "tests/api/contenido-errores.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-021",
+      "spec_file": "tests/api/contenido-errores.spec.ts",
+      "cobertura_rtm": true
+    },
+    {
+      "id_caso": "TC-022",
+      "spec_file": "tests/api/contenido-errores.spec.ts",
+      "cobertura_rtm": true
+    }
+  ],
+  "archivos_creados": {
+    "pages_o_clients": [
+      "src/api/contrato.ts",
+      "src/api/tasks.client.ts"
+    ],
+    "specs": [
+      "tests/api/consultar-tarea.spec.ts",
+      "tests/api/contenido-errores.spec.ts",
+      "tests/api/crear-tarea.spec.ts",
+      "tests/api/eliminar-tarea.spec.ts"
+    ],
+    "fixtures": [
+      "src/fixtures/contenido-error.ts",
+      "src/fixtures/datos.ts",
+      "src/fixtures/entorno.ts",
+      "src/fixtures/tareas.ts",
+      "src/fixtures/test.fixture.ts",
+      "src/fixtures/verificaciones.ts"
+    ]
+  },
+  "conciliacion": {
+    "n_pedidos": 22,
+    "m_entregados": 22,
+    "x_faltantes": 0,
+    "huerfanos": 0,
+    "ids_pedidos": [
+      "TC-001",
+      "TC-002",
+      "TC-003",
+      "TC-004",
+      "TC-005",
+      "TC-006",
+      "TC-007",
+      "TC-008",
+      "TC-009",
+      "TC-010",
+      "TC-011",
+      "TC-012",
+      "TC-013",
+      "TC-014",
+      "TC-015",
+      "TC-016",
+      "TC-017",
+      "TC-018",
+      "TC-019",
+      "TC-020",
+      "TC-021",
+      "TC-022"
+    ],
+    "ids_entregados": [
+      "TC-001",
+      "TC-002",
+      "TC-003",
+      "TC-004",
+      "TC-005",
+      "TC-006",
+      "TC-007",
+      "TC-008",
+      "TC-009",
+      "TC-010",
+      "TC-011",
+      "TC-012",
+      "TC-013",
+      "TC-014",
+      "TC-015",
+      "TC-016",
+      "TC-017",
+      "TC-018",
+      "TC-019",
+      "TC-020",
+      "TC-021",
+      "TC-022"
+    ],
+    "ids_faltantes": [],
+    "ids_huerfanos": []
+  },
+  "metricas": {
+    "total_casos_disenados": 22,
+    "total_casos_implementados": 22,
+    "porcentaje_cobertura_rtm": 100.0,
+    "paso5_coincidencias": 0,
+    "datos_obligatorios_no_declarados": 0
+  },
+  "listo_para_ejecucion": true
+}

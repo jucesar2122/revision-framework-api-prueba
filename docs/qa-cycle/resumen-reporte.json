@@ -1,0 +1,100 @@
+{
+  "proyecto": "Gestor de Tareas API (Prueba)",
+  "version": "No declarado (contrato 1.0.0)",
+  "fecha": "2026-12-22",
+  "dictamen_release": {
+    "veredicto": "APROBADO PARA RELEASE (GO)",
+    "regla_precedencia": 3,
+    "justificacion": "Regla 3: aprobación de 100% (mínimo 95%), 22 de 22 pruebas de severidad Alta ejecutadas, 0 defectos Críticos o Altos abiertos y flakiness de 0% (máximo 2%). La evidencia es de un simulador local: no autoriza el release de una API real."
+  },
+  "scorecard": {
+    "ejecucion_alta_cumple": true,
+    "pass_rate_cumple": true,
+    "defectos_criticos_cumple": true,
+    "defectos_altos_cumple": true,
+    "flakiness_cumple": true,
+    "umbrales": {
+      "pass_rate_min": {
+        "valor": 95,
+        "origen": "plan",
+        "registro": "Declarado en el Plan: 95"
+      },
+      "flakiness_max": {
+        "valor": 2,
+        "origen": "plan",
+        "registro": "Declarado en el Plan: 2"
+      }
+    }
+  },
+  "metricas_ejecucion": {
+    "total_ejecutadas": 22,
+    "passed": 22,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 0,
+    "pass_rate": 100.0,
+    "flakiness_rate": 0.0,
+    "pruebas_alta_pedidas": 22,
+    "pruebas_alta_ejecutadas": 22,
+    "porcentaje_alta": 100.0
+  },
+  "conciliacion": {
+    "n_pedidos": 22,
+    "m_reflejados": 22,
+    "x_faltantes": 0,
+    "huerfanos": 0,
+    "ids_pedidos": [
+      "TC-001",
+      "TC-002",
+      "TC-003",
+      "TC-004",
+      "TC-005",
+      "TC-006",
+      "TC-007",
+      "TC-008",
+      "TC-009",
+      "TC-010",
+      "TC-011",
+      "TC-012",
+      "TC-013",
+      "TC-014",
+      "TC-015",
+      "TC-016",
+      "TC-017",
+      "TC-018",
+      "TC-019",
+      "TC-020",
+      "TC-021",
+      "TC-022"
+    ],
+    "ids_reflejados": [
+      "TC-001",
+      "TC-002",
+      "TC-003",
+      "TC-004",
+      "TC-005",
+      "TC-006",
+      "TC-007",
+      "TC-008",
+      "TC-009",
+      "TC-010",
+      "TC-011",
+      "TC-012",
+      "TC-013",
+      "TC-014",
+      "TC-015",
+      "TC-016",
+      "TC-017",
+      "TC-018",
+      "TC-019",
+      "TC-020",
+      "TC-021",
+      "TC-022"
+    ],
+    "ids_faltantes": [],
+    "ids_huerfanos": []
+  },
+  "defectos": [],
+  "listo_para_retro": true,
+  "campos_faltantes": []
+}
